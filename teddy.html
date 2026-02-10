@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Teddy Day Surprise 🧸</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      padding: 20px;
+      text-align: center;
+      color: #4a1c1c;
+      background: #fff;
+    }
+
+    .page {
+      display: none;
+      max-width: 750px;
+      width: 100%;
+      background: rgba(255, 255, 255, 0.92);
+      padding: 30px;
+      border-radius: 22px;
+      box-shadow: 0 15px 35px rgba(0,0,0,0.22);
+    }
+
+    .page.active {
+      display: block;
+      animation: fadeIn 1s ease;
+    }
+
+    img {
+      max-width: 100%;
+      border-radius: 18px;
+      margin-top: 18px;
+    }
+
+    .teddy {
+      font-size: 65px;
+      margin-top: 20px;
+      animation: bounce 1s infinite;
+    }
+
+    #page3 {
+      background: url("https://drive.google.com/uc?export=view&id=1uaS8Z3Ogw7kGbL3Xl8iKliKPDjdJYFUV") center/cover no-repeat;
+      color: #fff;
+      text-shadow: 0 0 8px #000;
+      border: none;
+      box-shadow: none;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.95); }
+      to { opacity: 1; transform: scale(1); }
+    }
+    @keyframes bounce {
+      0%,100% { transform: translateY(0); }
+      50% { transform: translateY(-14px); }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- PAGE 1 -->
+  <div class="page active" id="page1">
+    <h1>happy teddy day my teddy 🧸</h1>
+    <img src="https://drive.google.com/uc?export=view&id=175IxPsVJcpW0ZSC4BNI6yZqUoeBGV6G7" alt="Teddy Day Image">
+  </div>
+
+  <!-- PAGE 2 -->
+  <div class="page" id="page2">
+    <p>
+      Happy Teddy Day, meri ek pyari si baat sun lo,<br>
+      Yeh teddy sirf gift nahi, meri feelings ka proof lo.<br><br>
+
+      Iske jaise soft ho tum, iske jaise cute,<br>
+      Tumhari ek smile se hi mera mood ho jata hai mute.<br><br>
+
+      Kal jo galti ho gayi, uske liye dil se sorry,<br>
+      Na ego tha, na attitude—bas ho gayi thodi si worry.<br><br>
+
+      Kabhi kabhi words galat ho jaate hain choose,<br>
+      Par feelings hamesha real thi, no excuse.<br><br>
+
+      Yeh teddy bole chupke se, “sab theek ho jayega,”<br>
+      Thoda sa muskura do, sab phir pehle jaisa ho jayega.<br><br>
+
+      Happy Teddy Day 💕 aur ek choti si request meri,<br>
+      Galti bhool jao… kyunki care aaj bhi utni hi gehri 🧸💫
+    </p>
+    <div class="teddy">🧸</div>
+  </div>
+
+  <!-- PAGE 3 -->
+  <div class="page" id="page3">
+    <h1 style="font-size: 50px;">I HATE YOU LIKE</h1>
+    <h2 style="font-size: 40px;">EREN HATE MIKASA.</h2>
+  </div>
+
+  <script>
+    let currentPage = 1;
+    const totalPages = 3;
+    const gapTime = 10000; // 10 seconds
+
+    setInterval(() => {
+      document.getElementById(`page${currentPage}`).classList.remove("active");
+      currentPage++;
+      if (currentPage <= totalPages) {
+        document.getElementById(`page${currentPage}`).classList.add("active");
+      }
+    }, gapTime);
+  </script>
+
+</body>
+</html>
